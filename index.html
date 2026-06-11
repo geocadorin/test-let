@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Letícia Ferreira - Criadora UGC Especialista em Conversão & Ads</title>
+    <meta name="description" content="Aumente seu ROAS e engajamento com vídeos autênticos. Criadora UGC ideal para Meta Ads, TikTok e E-commerce no Brasil. Solicite um orçamento.">
+    <meta name="keywords" content="Criadora UGC Brasil, UGC Creator, Conteúdo para marcas, Criativos para tráfego pago">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        offwhite: '#F9F9F9',
+                        warmgrey: '#EBEBEB',
+                        absoluteblack: '#111111',
+                        olive: '#3A4D39',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS para Animações e Efeitos -->
+    <style>
+        /* Animação Marquee (Letreiro de Logos) */
+        .marquee-container {
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+        }
+        .marquee-content {
+            display: inline-block;
+            animation: marquee 25s linear infinite;
+        }
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        
+        /* Glassmorphism para o Header */
+        .glass {
+            background: rgba(249, 249, 249, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        /* Efeito de Hover nas Imagens do Portfólio */
+        .portfolio-card:hover .play-icon {
+            opacity: 1;
+            transform: scale(1.1);
+        }
+        .portfolio-card img {
+            transition: transform 0.5s ease;
+        }
+        .portfolio-card:hover img {
+            transform: scale(1.03);
+        }
+
+        /* Esconder Scrollbar nativa mas manter o scroll (para grids horizontais se necessário) */
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+<body class="bg-offwhite text-absoluteblack font-sans antialiased selection:bg-olive selection:text-white">
+
+    <!-- Navegação Sticky -->
+    <nav id="navbar" class="fixed w-full z-50 transition-all duration-300 py-4" data-aos="fade-down" data-aos-duration="1000">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="text-2xl font-serif font-bold text-absoluteblack">Letícia Ferreira.</a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#portfolio" class="hover:text-olive transition-colors">O Trabalho</a>
+                <a href="#servicos" class="hover:text-olive transition-colors">Serviços</a>
+                <a href="#processo" class="hover:text-olive transition-colors">Processo</a>
+                <a href="#faq" class="hover:text-olive transition-colors">FAQ</a>
+            </div>
+            <a href="#contato" class="hidden md:inline-flex bg-absoluteblack text-white px-5 py-2.5 rounded-full text-sm font-medium hover:bg-olive transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                Solicitar Orçamento
+            </a>
+            <!-- Menu Mobile Toggle (Ícone) -->
+            <button class="md:hidden text-absoluteblack">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ETAPA 3: HERO SECTION -->
+    <header class="relative h-screen flex items-center justify-center overflow-hidden">
+        <!-- Background Overlay Escuro -->
+        <div class="absolute inset-0 bg-black/60 z-10"></div>
+        
+        <!-- Vídeo de Fundo (Exemplo usando URL placeholder) -->
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover z-0">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-young-woman-recording-video-on-her-smartphone-41221-large.mp4" type="video/mp4">
+        </video>
+
+        <div class="relative z-20 text-center px-6 max-w-4xl mx-auto mt-20">
+            <!-- Badge -->
+            <div class="inline-flex items-center space-x-2 bg-white/10 backdrop-blur-md text-white px-4 py-1.5 rounded-full text-sm font-medium mb-6 border border-white/20" data-aos="fade-down" data-aos-delay="200">
+                <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+                <span>+10M de Visualizações Geradas</span>
+            </div>
+            
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white leading-tight mb-6 hidden">Criadora UGC para Marcas e Anúncios de Conversão</h1>
+            <!-- H1 Foco na leitura do usuário (O H1 SEO acima está oculto visualmente ou mesclado) -->
+            <h1 class="text-4xl md:text-6xl lg:text-7xl font-serif font-bold text-white leading-tight mb-6" data-aos="zoom-in" data-aos-delay="400">
+                Conteúdos autênticos que transformam <span class="italic text-gray-300">espectadores em clientes.</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-gray-200 mb-10 font-light max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="600">
+                Ajudo marcas de e-commerce e aplicativos a reduzirem o CPA e aumentarem as vendas através de vídeos curtos, nativos e altamente persuasivos.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row justify-center items-center space-y-4 sm:space-y-0 sm:space-x-4" data-aos="fade-up" data-aos-delay="800">
+                <a href="#contato" class="w-full sm:w-auto bg-olive text-white px-8 py-4 rounded-full text-lg font-medium hover:bg-green-900 transition-all shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                    Solicitar Orçamento
+                </a>
+                <a href="#portfolio" class="w-full sm:w-auto bg-transparent border border-white text-white px-8 py-4 rounded-full text-lg font-medium hover:bg-white hover:text-absoluteblack transition-all">
+                    Ver Portfólio
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ETAPA 4: PROVA SOCIAL (MARQUEE) -->
+    <section class="py-12 bg-white border-b border-gray-100" data-aos="fade-in" data-aos-delay="1000">
+        <div class="max-w-7xl mx-auto px-6 mb-6 text-center">
+            <p class="text-sm font-semibold tracking-widest text-gray-400 uppercase">Marcas que confiam na estratégia</p>
+        </div>
+        <div class="marquee-container w-full">
+            <div class="marquee-content flex space-x-16 items-center px-8 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                <!-- Logos simulados com texto para o exemplo -->
+                <h2 class="text-2xl font-serif font-bold text-gray-800">Acme Corp.</h2>
+                <h2 class="text-2xl font-serif font-bold text-gray-800">Lumina E-commerce</h2>
+                <h2 class="text-2xl font-serif font-bold text-gray-800">SaaS Growth</h2>
+                <h2 class="text-2xl font-serif font-bold text-gray-800">TechNova</h2>
+                <h2 class="text-2xl font-serif font-bold text-gray-800">Beauty Co.</h2>
+                <!-- Duplicado para criar o loop contínuo -->
+                <h2 class="text-2xl font-serif font-bold text-gray-800">Acme Corp.</h2>
+                <h2 class="text-2xl font-serif font-bold text-gray-800">Lumina E-commerce</h2>
+                <h2 class="text-2xl font-serif font-bold text-gray-800">SaaS Growth</h2>
+                <h2 class="text-2xl font-serif font-bold text-gray-800">TechNova</h2>
+                <h2 class="text-2xl font-serif font-bold text-gray-800">Beauty Co.</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- ETAPA 5: PORTFÓLIO -->
+    <section id="portfolio" class="py-24 bg-offwhite">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="mb-16 md:flex justify-between items-end" data-aos="fade-up">
+                <div class="max-w-2xl">
+                    <h2 class="text-4xl md:text-5xl font-serif font-bold mb-4">O Trabalho</h2>
+                    <p class="text-gray-600 text-lg">Criativos focados em retenção de tela e conversão. Clique para ver os resultados.</p>
+                </div>
+                <!-- Filtros (Visual apenas para o mockup) -->
+                <div class="mt-8 md:mt-0 flex space-x-4 overflow-x-auto no-scrollbar pb-2">
+                    <button class="px-4 py-2 bg-absoluteblack text-white rounded-full text-sm whitespace-nowrap">Todos</button>
+                    <button class="px-4 py-2 bg-warmgrey hover:bg-gray-200 rounded-full text-sm whitespace-nowrap transition">Beleza</button>
+                    <button class="px-4 py-2 bg-warmgrey hover:bg-gray-200 rounded-full text-sm whitespace-nowrap transition">Aplicativos</button>
+                </div>
+            </div>
+
+            <!-- Grid de Vídeos 9:16 -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+                <!-- Card 1 -->
+                <article class="portfolio-card group relative rounded-2xl overflow-hidden shadow-lg cursor-pointer aspect-[9/16] bg-gray-200" data-aos="zoom-in-up" data-aos-delay="100">
+                    <video autoplay loop muted playsinline class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-young-woman-applying-makeup-in-front-of-the-mirror-40263-large.mp4" type="video/mp4">
+                    </video>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent flex flex-col justify-end p-6 text-white opacity-90 group-hover:opacity-100 transition-opacity duration-300">
+                        <div class="play-icon absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-300 group-hover:scale-110">
+                            <i data-lucide="play-circle" class="w-16 h-16 text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.5)]"></i>
+                        </div>
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            <span class="inline-block px-3 py-1 bg-green-500/20 backdrop-blur-md border border-green-500/30 rounded-full text-xs font-bold uppercase tracking-wider mb-3 text-green-400">Beleza • Meta Ads</span>
+                            <h3 class="font-serif text-2xl font-medium leading-tight">ROAS 4x em Campanha de Topo de Funil</h3>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="portfolio-card group relative rounded-2xl overflow-hidden shadow-lg cursor-pointer aspect-[9/16] bg-gray-200" data-aos="zoom-in-up" data-aos-delay="200">
+                    <video autoplay loop muted playsinline class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-girl-in-a-living-room-with-her-phone-and-coffee-41311-large.mp4" type="video/mp4">
+                    </video>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent flex flex-col justify-end p-6 text-white opacity-90 group-hover:opacity-100 transition-opacity duration-300">
+                        <div class="play-icon absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-300 group-hover:scale-110">
+                            <i data-lucide="play-circle" class="w-16 h-16 text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.5)]"></i>
+                        </div>
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            <span class="inline-block px-3 py-1 bg-green-500/20 backdrop-blur-md border border-green-500/30 rounded-full text-xs font-bold uppercase tracking-wider mb-3 text-green-400">App SaaS • TikTok Ads</span>
+                            <h3 class="font-serif text-2xl font-medium leading-tight">-30% no Custo de Instalação (CPI)</h3>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Card 3 -->
+                <article class="portfolio-card group relative rounded-2xl overflow-hidden shadow-lg cursor-pointer aspect-[9/16] bg-gray-200" data-aos="zoom-in-up" data-aos-delay="300">
+                    <video autoplay loop muted playsinline class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-sporty-young-woman-running-on-the-beach-40149-large.mp4" type="video/mp4">
+                    </video>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent flex flex-col justify-end p-6 text-white opacity-90 group-hover:opacity-100 transition-opacity duration-300">
+                        <div class="play-icon absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-300 group-hover:scale-110">
+                            <i data-lucide="play-circle" class="w-16 h-16 text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.5)]"></i>
+                        </div>
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            <span class="inline-block px-3 py-1 bg-green-500/20 backdrop-blur-md border border-green-500/30 rounded-full text-xs font-bold uppercase tracking-wider mb-3 text-green-400">Fitness • Reels</span>
+                            <h3 class="font-serif text-2xl font-medium leading-tight">Engajamento Orgânico +150%</h3>
+                        </div>
+                    </div>
+                </article>
+                
+                <!-- Card 4 -->
+                <article class="portfolio-card group relative rounded-2xl overflow-hidden shadow-lg cursor-pointer aspect-[9/16] bg-gray-200" data-aos="zoom-in-up" data-aos-delay="400">
+                    <video autoplay loop muted playsinline class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <source src="https://assets.mixkit.co/videos/preview/mixkit-beautiful-woman-trying-on-clothes-41320-large.mp4" type="video/mp4">
+                    </video>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent flex flex-col justify-end p-6 text-white opacity-90 group-hover:opacity-100 transition-opacity duration-300">
+                        <div class="play-icon absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 opacity-0 group-hover:opacity-100 transition-all duration-300 group-hover:scale-110">
+                            <i data-lucide="play-circle" class="w-16 h-16 text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.5)]"></i>
+                        </div>
+                        <div class="transform translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                            <span class="inline-block px-3 py-1 bg-green-500/20 backdrop-blur-md border border-green-500/30 rounded-full text-xs font-bold uppercase tracking-wider mb-3 text-green-400">Moda • TikTok Ads</span>
+                            <h3 class="font-serif text-2xl font-medium leading-tight">CPA Reduzido pela Metade</h3>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ETAPA 7: RESULTADOS (Contadores) -->
+    <section class="py-20 bg-absoluteblack text-white relative overflow-hidden" id="resultados">
+        <!-- Decorator -->
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[80%] h-[80%] bg-olive/20 blur-[120px] rounded-full pointer-events-none"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center relative z-10" data-aos="fade-up">
+            <div class="transform hover:scale-105 transition-transform duration-300">
+                <h4 class="text-5xl md:text-6xl font-serif font-bold text-olive mb-2 flex justify-center"><span class="counter" data-target="45">0</span>%</h4>
+                <p class="text-sm text-gray-400 font-medium uppercase tracking-wider">Hook Rate Médio (3s)</p>
+            </div>
+            <div class="transform hover:scale-105 transition-transform duration-300">
+                <h4 class="text-5xl md:text-6xl font-serif font-bold text-olive mb-2 flex justify-center">+<span class="counter" data-target="50">0</span></h4>
+                <p class="text-sm text-gray-400 font-medium uppercase tracking-wider">Marcas Atendidas</p>
+            </div>
+            <div class="transform hover:scale-105 transition-transform duration-300">
+                <h4 class="text-5xl md:text-6xl font-serif font-bold text-olive mb-2 flex justify-center"><span class="counter" data-target="4">0</span>K</h4>
+                <p class="text-sm text-gray-400 font-medium uppercase tracking-wider">Qualidade de Estúdio</p>
+            </div>
+            <div class="transform hover:scale-105 transition-transform duration-300">
+                <h4 class="text-5xl md:text-6xl font-serif font-bold text-olive mb-2 flex justify-center"><span class="counter" data-target="5">0</span>d</h4>
+                <p class="text-sm text-gray-400 font-medium uppercase tracking-wider">Entrega do Rascunho</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ETAPA 6: SERVIÇOS -->
+    <section id="servicos" class="py-24 bg-warmgrey">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold mb-4">O que eu entrego</h2>
+                <p class="text-gray-600 text-lg">Pacotes pensados para cada etapa do funil.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card Serviço 1 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group border border-transparent hover:border-olive/20" data-aos="fade-up" data-aos-delay="100">
+                    <div class="w-14 h-14 bg-offwhite rounded-2xl flex items-center justify-center mb-6 text-olive group-hover:scale-110 group-hover:bg-olive group-hover:text-white transition-all duration-300">
+                        <i data-lucide="flask-conical" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold mb-3">Pacote Teste A/B</h3>
+                    <p class="text-gray-600 mb-6 line-clamp-3">4 vídeos (1 roteiro base + 4 ganchos diferentes). Ideal para descobrir qual ângulo converte mais barato.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-sm"><i data-lucide="check" class="w-4 h-4 text-olive mr-2"></i> Meta & TikTok Ads</li>
+                        <li class="flex items-center text-sm"><i data-lucide="check" class="w-4 h-4 text-olive mr-2"></i> Alta Escala</li>
+                    </ul>
+                </div>
+
+                <!-- Card Serviço 2 -->
+                <div class="bg-absoluteblack text-white p-10 rounded-3xl shadow-lg transform md:-translate-y-4 hover:-translate-y-6 transition-all duration-300 border border-gray-800 hover:border-olive/50 group hover:shadow-olive/20 hover:shadow-2xl" data-aos="fade-up" data-aos-delay="200">
+                    <div class="w-14 h-14 bg-gray-800 rounded-2xl flex items-center justify-center mb-6 text-white group-hover:scale-110 group-hover:bg-olive transition-all duration-300">
+                        <i data-lucide="smartphone" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold mb-3">Orgânico Retenção</h3>
+                    <p class="text-gray-400 mb-6">Vídeos focados em trends, storytelling e educação do consumidor para aumentar o engajamento e a comunidade.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-sm"><i data-lucide="check" class="w-4 h-4 text-green-400 mr-2"></i> Reels & Shorts</li>
+                        <li class="flex items-center text-sm"><i data-lucide="check" class="w-4 h-4 text-green-400 mr-2"></i> Brand Awareness</li>
+                    </ul>
+                </div>
+
+                <!-- Card Serviço 3 -->
+                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-2 group border border-transparent hover:border-olive/20" data-aos="fade-up" data-aos-delay="300">
+                    <div class="w-14 h-14 bg-offwhite rounded-2xl flex items-center justify-center mb-6 text-olive group-hover:scale-110 group-hover:bg-olive group-hover:text-white transition-all duration-300">
+                        <i data-lucide="folder-open" class="w-7 h-7"></i>
+                    </div>
+                    <h3 class="text-2xl font-serif font-bold mb-3">Raw Footage (Brutos)</h3>
+                    <p class="text-gray-600 mb-6 line-clamp-3">Entrega de todo o material gravado sem edição final. Dá total liberdade para a equipe de edição interna criar dezenas de variações.</p>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-center text-sm"><i data-lucide="check" class="w-4 h-4 text-olive mr-2"></i> Agências de Growth</li>
+                        <li class="flex items-center text-sm"><i data-lucide="check" class="w-4 h-4 text-olive mr-2"></i> Flexibilidade Máxima</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ETAPA 8: SOBRE MIM -->
+    <section class="py-24 bg-offwhite">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="order-2 md:order-1 relative" data-aos="fade-right">
+                <!-- Imagem -->
+                <div class="aspect-[4/5] rounded-3xl overflow-hidden shadow-2xl relative group">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=800&auto=format&fit=crop" alt="Estrategista UGC" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+                    <div class="absolute inset-0 bg-olive/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                </div>
+                <!-- Card flutuante estilo Glassmorphism -->
+                <div class="absolute -bottom-8 -right-8 bg-white/90 backdrop-blur-xl p-6 rounded-2xl shadow-2xl hidden lg:block border border-gray-100 transform hover:-translate-y-2 transition-transform duration-300">
+                    <p class="font-serif font-bold text-xl mb-1">A Estrategista</p>
+                    <p class="text-sm text-gray-500">Por trás das câmeras</p>
+                </div>
+            </div>
+            
+            <div class="order-1 md:order-2" data-aos="fade-left">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6">Não faço dancinhas.<br><span class="italic text-gray-400">Crio estratégias visuais.</span></h2>
+                <div class="space-y-6 text-gray-600 text-lg leading-relaxed">
+                    <p>Sempre fui apaixonada por comunicação, mas percebi cedo que o mercado de anúncios estava quebrado. Os consumidores pararam de acreditar em propagandas perfeitas de estúdio; eles querem ver pessoas reais resolvendo problemas reais.</p>
+                    <p>Foi assim que mergulhei no universo do UGC. Combinei meu olhar estético com o estudo profundo de copywriting e gatilhos mentais.</p>
+                    <p>Hoje, não me considero apenas uma criadora de conteúdo, mas uma <strong>parceira de growth</strong> para as marcas que atendo. Meu objetivo é simples: fazer o seu produto brilhar e o seu caixa girar, tudo de forma autêntica e conectada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ETAPA 9: PROCESSO DE TRABALHO -->
+    <section id="processo" class="py-24 bg-white border-y border-gray-100">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-serif font-bold mb-4">Como Trabalhamos Juntos</h2>
+                <p class="text-gray-600 text-lg">Processos previsíveis, sem surpresas. Marcas amam organização, e eu também.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+                <!-- Linha conectora (visível apenas em telas grandes) -->
+                <div class="hidden lg:block absolute top-12 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-gray-200 to-transparent -z-20"></div>
+                
+                <!-- Passo 1 -->
+                <div class="relative p-6 bg-white rounded-3xl hover:shadow-xl transition-all duration-300 group hover:-translate-y-2 border border-transparent hover:border-gray-100" data-aos="fade-up" data-aos-delay="0">
+                    <div class="text-5xl font-serif font-bold text-warmgrey absolute top-4 right-6 group-hover:text-olive/20 transition-colors duration-300">01</div>
+                    <div class="w-12 h-12 bg-offwhite rounded-full flex items-center justify-center text-olive mb-4 group-hover:bg-olive group-hover:text-white transition-all duration-300">
+                        <i data-lucide="message-square" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Briefing & Alinhamento</h3>
+                    <p class="text-sm text-gray-600">Entendemos o seu produto, dores do público e a oferta principal.</p>
+                </div>
+                <!-- Passo 2 -->
+                <div class="relative p-6 bg-white rounded-3xl hover:shadow-xl transition-all duration-300 group hover:-translate-y-2 border border-transparent hover:border-gray-100" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-5xl font-serif font-bold text-warmgrey absolute top-4 right-6 group-hover:text-olive/20 transition-colors duration-300">02</div>
+                    <div class="w-12 h-12 bg-offwhite rounded-full flex items-center justify-center text-olive mb-4 group-hover:bg-olive group-hover:text-white transition-all duration-300">
+                        <i data-lucide="search" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Pesquisa & Roteiro</h3>
+                    <p class="text-sm text-gray-600">Estudo da concorrência e criação de roteiros com foco em ganchos fortes.</p>
+                </div>
+                <!-- Passo 3 -->
+                <div class="relative p-6 bg-white rounded-3xl hover:shadow-xl transition-all duration-300 group hover:-translate-y-2 border border-transparent hover:border-gray-100" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-5xl font-serif font-bold text-warmgrey absolute top-4 right-6 group-hover:text-olive/20 transition-colors duration-300">03</div>
+                    <div class="w-12 h-12 bg-offwhite rounded-full flex items-center justify-center text-olive mb-4 group-hover:bg-olive group-hover:text-white transition-all duration-300">
+                        <i data-lucide="video" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Produção & Edição</h3>
+                    <p class="text-sm text-gray-600">Gravação profissional e edição dinâmica estilo nativo.</p>
+                </div>
+                <!-- Passo 4 -->
+                <div class="relative p-6 bg-white rounded-3xl hover:shadow-xl transition-all duration-300 group hover:-translate-y-2 border border-transparent hover:border-gray-100" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-5xl font-serif font-bold text-warmgrey absolute top-4 right-6 group-hover:text-olive/20 transition-colors duration-300">04</div>
+                    <div class="w-12 h-12 bg-offwhite rounded-full flex items-center justify-center text-olive mb-4 group-hover:bg-olive group-hover:text-white transition-all duration-300">
+                        <i data-lucide="check-circle" class="w-5 h-5"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Entrega Final</h3>
+                    <p class="text-sm text-gray-600">Arquivos em alta resolução liberados com direitos de uso de imagem.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ETAPA 10: FAQ (Acordeão) -->
+    <section id="faq" class="py-24 bg-offwhite">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-4xl md:text-5xl font-serif font-bold mb-12 text-center" data-aos="fade-up">Dúvidas Frequentes</h2>
+            
+            <div class="space-y-4">
+                <!-- Item FAQ 1 -->
+                <details class="group bg-white p-6 rounded-2xl shadow-sm border border-gray-100 open:shadow-md transition-all" data-aos="fade-up" data-aos-delay="100">
+                    <summary class="flex justify-between items-center font-medium cursor-pointer list-none text-lg">
+                        O que é conteúdo UGC?
+                        <span class="transition group-open:rotate-180">
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-400"></i>
+                        </span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 text-sm leading-relaxed">
+                        É o User Generated Content, vídeos autênticos focados em mostrar a experiência real de um usuário com o seu produto, gerando extrema confiança em comparação a anúncios tradicionais.
+                    </p>
+                </details>
+
+                <!-- Item FAQ 2 -->
+                <details class="group bg-white p-6 rounded-2xl shadow-sm border border-gray-100 open:shadow-md transition-all" data-aos="fade-up" data-aos-delay="200">
+                    <summary class="flex justify-between items-center font-medium cursor-pointer list-none text-lg">
+                        Qual o prazo de entrega?
+                        <span class="transition group-open:rotate-180">
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-400"></i>
+                        </span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 text-sm leading-relaxed">
+                        O padrão são 5 a 7 dias úteis após a chegada do produto físico ao estúdio ou aprovação do briefing (para produtos digitais e SaaS).
+                    </p>
+                </details>
+
+                <!-- Item FAQ 3 -->
+                <details class="group bg-white p-6 rounded-2xl shadow-sm border border-gray-100 open:shadow-md transition-all" data-aos="fade-up" data-aos-delay="300">
+                    <summary class="flex justify-between items-center font-medium cursor-pointer list-none text-lg">
+                        Os direitos de imagem estão inclusos?
+                        <span class="transition group-open:rotate-180">
+                            <i data-lucide="chevron-down" class="w-5 h-5 text-gray-400"></i>
+                        </span>
+                    </summary>
+                    <p class="text-gray-600 mt-4 text-sm leading-relaxed">
+                        Sim, o orçamento inclui o licenciamento da minha imagem para uso digital por um período pré-determinado (geralmente 3 a 6 meses para Meta/TikTok Ads, e vitalício para postagens orgânicas).
+                    </p>
+                </details>
+                
+                <!-- Nota: Outras perguntas do briefing podem ser facilmente adicionadas copiando o bloco <details> -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ETAPA 11: CTA FINAL -->
+    <section id="contato" class="py-24 bg-olive text-white relative overflow-hidden">
+        <!-- Elemento de Fundo Decorativo -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden opacity-10 pointer-events-none">
+            <svg viewBox="0 0 100 100" preserveAspectRatio="none" class="w-full h-full">
+                <path d="M0,100 C30,50 70,50 100,0 L100,100 Z" fill="currentColor"></path>
+            </svg>
+        </div>
+
+        <div class="max-w-4xl mx-auto px-6 text-center relative z-10" data-aos="zoom-in">
+            <h2 class="text-4xl md:text-6xl font-serif font-bold mb-6">Pronta para Escalar?</h2>
+            <p class="text-lg md:text-xl text-green-100 mb-10 font-light max-w-2xl mx-auto">
+                Vamos transformar seus anúncios no melhor investimento da sua marca. Devido à alta dedicação a cada projeto, aceito apenas <strong>5 novas marcas por mês</strong>.
+            </p>
+            
+            <a href="https://wa.me/5511999999999" target="_blank" class="inline-flex items-center justify-center bg-white text-absoluteblack px-8 py-4 rounded-full text-lg font-bold hover:bg-gray-100 transition-all shadow-2xl transform hover:-translate-y-1 mb-8" data-aos="fade-up" data-aos-delay="200">
+                <i data-lucide="message-circle" class="w-5 h-5 mr-2"></i>
+                Falar com a Estrategista no WhatsApp
+            </a>
+            
+            <div class="flex flex-col items-center justify-center" data-aos="fade-up" data-aos-delay="400">
+                <div class="flex space-x-1 mb-2 text-yellow-400">
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                    <i data-lucide="star" class="w-5 h-5 fill-current"></i>
+                </div>
+                <p class="text-sm font-medium text-green-200">Avaliada em 5/5 por dezenas de marcas de e-commerce.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-absoluteblack text-gray-500 py-8 text-center border-t border-gray-800" data-aos="fade-in">
+        <p class="text-sm">&copy; 2026 SeuNome. Todos os direitos reservados. Design focado em conversão.</p>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        // 1. Inicializar Ícones
+        lucide.createIcons();
+
+        // 2. Inicializar Animações AOS
+        AOS.init({
+            once: true, // Anima apenas na primeira vez que rola a página
+            offset: 50, // Dispara a animação 50px antes do elemento aparecer
+            duration: 800, // Duração de 0.8s
+            easing: 'ease-out-cubic',
+        });
+
+        // 3. Lógica do Navbar Sticky (Glassmorphism on scroll)
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('glass');
+                navbar.classList.remove('py-4');
+                navbar.classList.add('py-2');
+            } else {
+                navbar.classList.remove('glass');
+                navbar.classList.add('py-4');
+                navbar.classList.remove('py-2');
+            }
+        });
+
+        // 4. Lógica do Contador Animado (Resultados)
+        const counters = document.querySelectorAll('.counter');
+        const speed = 200; // Divisor de velocidade, quanto menor, mais rápido
+
+        const animateCounters = () => {
+            counters.forEach(counter => {
+                const updateCount = () => {
+                    const target = +counter.getAttribute('data-target');
+                    const count = +counter.innerText;
+                    
+                    // Incremento por frame
+                    const inc = target / speed;
+
+                    if (count < target) {
+                        counter.innerText = Math.ceil(count + inc);
+                        setTimeout(updateCount, 15);
+                    } else {
+                        counter.innerText = target;
+                    }
+                };
+                updateCount();
+            });
+        };
+
+        // Usar Intersection Observer para rodar a animação apenas quando visível
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    animateCounters();
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        const resultsSection = document.getElementById('resultados');
+        if (resultsSection) {
+            observer.observe(resultsSection);
+        }
+    </script>
+</body>
+</html>
